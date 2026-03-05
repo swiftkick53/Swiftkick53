@@ -1,6 +1,6 @@
 # John B. Andrews — Sales Operations & Automation Engineer
 
-👋 Sales leader who builds revenue operations from zero. $21M+ in career sales across greenfield international launches, team scaling, and enterprise inside sales. Three-time President's Club. Builder of systems, teams, and culture.
+👋 Sales leader who builds revenue operations from zero. $30M+ in career sales across greenfield international launches, team scaling, and enterprise inside sales. Three-time President's Club. Builder of systems, teams, and culture.
 
 ## What I Do
 
